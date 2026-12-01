@@ -1,0 +1,24 @@
+# One-click deploy: Render Dashboard -> New -> Blueprint -> pick this repo.
+services:
+  - type: web
+    name: parchi-api
+    runtime: python
+    plan: free
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt && python scripts/prefetch_model.py
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips="*"
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: GROQ_API_KEY
+        sync: false          # paste your key in the dashboard (optional - users can also add their own in the UI)
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
+      - key: GROQ_FAST_MODEL
+        value: openai/gpt-oss-20b
+      - key: GROQ_VISION_MODEL
+        value: qwen/qwen3.8-27b
+      - key: CORS_ORIGINS
+        value: "*"            # after Vercel deploy, set to your Vercel URL, e.g. https://parchi.vercel.app
+      - key: EMBED_CACHE
+        value: /opt/render/project/src/.models

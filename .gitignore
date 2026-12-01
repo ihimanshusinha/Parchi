@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+data/
+.models/
+_to_delete/
+.DS_Store
+frontend/dist/
+.vercel/
+*.log

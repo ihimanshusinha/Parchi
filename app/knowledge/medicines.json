@@ -1,0 +1,978 @@
+[
+ {
+  "brand": "Dolo 650",
+  "aliases": [
+   "Dolo"
+  ],
+  "generic": "Paracetamol 650 mg",
+  "form": "Tablet",
+  "class": "Analgesic / antipyretic",
+  "uses": "Fever and mild-to-moderate pain (headache, body ache, toothache).",
+  "side_effects": "Usually well tolerated; rarely nausea or rash.",
+  "cautions": "Do not take more than the maximum daily amount on the label. Avoid alcohol. Do not take together with other medicines that also contain paracetamol (many cold and pain combinations do)."
+ },
+ {
+  "brand": "Crocin",
+  "aliases": [
+   "Crocin 650",
+   "Crocin Advance"
+  ],
+  "generic": "Paracetamol (500 mg / 650 mg)",
+  "form": "Tablet",
+  "class": "Analgesic / antipyretic",
+  "uses": "Fever and mild pain.",
+  "side_effects": "Usually well tolerated; rarely rash.",
+  "cautions": "Do not take more than the maximum daily amount on the label. Avoid alcohol. Do not take together with other medicines that also contain paracetamol (many cold and pain combinations do)."
+ },
+ {
+  "brand": "Calpol",
+  "aliases": [
+   "Calpol 500",
+   "Calpol 650",
+   "Calpol syrup"
+  ],
+  "generic": "Paracetamol",
+  "form": "Tablet",
+  "class": "Analgesic / antipyretic",
+  "uses": "Fever and mild pain; syrup and drop forms are used for children.",
+  "side_effects": "Usually well tolerated.",
+  "cautions": "Do not take more than the maximum daily amount on the label. Avoid alcohol. Do not take together with other medicines that also contain paracetamol (many cold and pain combinations do). For children, the amount depends on weight — follow the slip or ask the pharmacist."
+ },
+ {
+  "brand": "Combiflam",
+  "aliases": [],
+  "generic": "Ibuprofen 400 mg + Paracetamol 325 mg",
+  "form": "Tablet",
+  "class": "NSAID + analgesic combination",
+  "uses": "Pain with inflammation (body ache, dental pain, sprains) and fever.",
+  "side_effects": "Acidity, stomach upset, nausea.",
+  "cautions": "Take after food. Avoid if you have stomach ulcers, kidney disease or are allergic to painkillers; use with care in asthma. Do not combine with other painkillers unless told. Contains paracetamol."
+ },
+ {
+  "brand": "Brufen",
+  "aliases": [
+   "Brufen 400"
+  ],
+  "generic": "Ibuprofen (200/400/600 mg)",
+  "form": "Tablet",
+  "class": "NSAID",
+  "uses": "Pain, inflammation and fever.",
+  "side_effects": "Acidity, stomach pain, nausea.",
+  "cautions": "Take after food. Avoid if you have stomach ulcers, kidney disease or are allergic to painkillers; use with care in asthma. Do not combine with other painkillers unless told."
+ },
+ {
+  "brand": "Zerodol-P",
+  "aliases": [
+   "Zerodol P"
+  ],
+  "generic": "Aceclofenac 100 mg + Paracetamol 325 mg",
+  "form": "Tablet",
+  "class": "NSAID + analgesic combination",
+  "uses": "Joint, back and muscle pain with inflammation.",
+  "side_effects": "Acidity, nausea, dizziness.",
+  "cautions": "Take after food. Avoid if you have stomach ulcers, kidney disease or are allergic to painkillers; use with care in asthma. Do not combine with other painkillers unless told. Contains paracetamol."
+ },
+ {
+  "brand": "Zerodol-SP",
+  "aliases": [
+   "Zerodol SP"
+  ],
+  "generic": "Aceclofenac + Paracetamol + Serratiopeptidase",
+  "form": "Tablet",
+  "class": "NSAID combination with enzyme",
+  "uses": "Pain and swelling after injury, dental or minor surgery.",
+  "side_effects": "Acidity, nausea.",
+  "cautions": "Take after food. Avoid if you have stomach ulcers, kidney disease or are allergic to painkillers; use with care in asthma. Do not combine with other painkillers unless told. Contains paracetamol."
+ },
+ {
+  "brand": "Voveran 50",
+  "aliases": [
+   "Voveran",
+   "Voveran SR"
+  ],
+  "generic": "Diclofenac 50 mg",
+  "form": "Tablet",
+  "class": "NSAID",
+  "uses": "Pain and inflammation (joints, back, injury).",
+  "side_effects": "Acidity, stomach pain, nausea.",
+  "cautions": "Take after food. Avoid if you have stomach ulcers, kidney disease or are allergic to painkillers; use with care in asthma. Do not combine with other painkillers unless told."
+ },
+ {
+  "brand": "Ultracet",
+  "aliases": [],
+  "generic": "Tramadol 37.5 mg + Paracetamol 325 mg",
+  "form": "Tablet",
+  "class": "Opioid analgesic combination",
+  "uses": "Moderate to severe pain.",
+  "side_effects": "Drowsiness, dizziness, nausea, constipation.",
+  "cautions": "Can be habit-forming — use only as prescribed. Avoid alcohol and driving. Contains paracetamol."
+ },
+ {
+  "brand": "Meftal-Spas",
+  "aliases": [
+   "Meftal Spas"
+  ],
+  "generic": "Mefenamic acid 250 mg + Dicyclomine 10 mg",
+  "form": "Tablet",
+  "class": "NSAID + antispasmodic",
+  "uses": "Abdominal cramps and period pain.",
+  "side_effects": "Dry mouth, drowsiness, acidity.",
+  "cautions": "Take after food. Avoid if you have stomach ulcers, kidney disease or are allergic to painkillers; use with care in asthma. Do not combine with other painkillers unless told."
+ },
+ {
+  "brand": "Cyclopam",
+  "aliases": [],
+  "generic": "Dicyclomine 20 mg + Paracetamol 500 mg",
+  "form": "Tablet",
+  "class": "Antispasmodic + analgesic",
+  "uses": "Stomach cramps and abdominal colic.",
+  "side_effects": "Dry mouth, dizziness, drowsiness.",
+  "cautions": "Contains paracetamol. Avoid alcohol and driving if drowsy."
+ },
+ {
+  "brand": "Pan 40",
+  "aliases": [
+   "Pan",
+   "Pan40"
+  ],
+  "generic": "Pantoprazole 40 mg",
+  "form": "Tablet",
+  "class": "Proton pump inhibitor (acid reducer)",
+  "uses": "Acidity, heartburn, GERD, stomach ulcers; also to protect the stomach with painkillers.",
+  "side_effects": "Headache, diarrhoea, gas.",
+  "cautions": "Usually taken 30–60 minutes before breakfast or as directed. Long-term use should be reviewed by a doctor."
+ },
+ {
+  "brand": "Pan-D",
+  "aliases": [
+   "Pan D",
+   "PanD"
+  ],
+  "generic": "Pantoprazole 40 mg + Domperidone 30 mg (SR)",
+  "form": "Capsule",
+  "class": "Acid reducer + anti-nausea",
+  "uses": "Acidity with nausea, bloating or reflux.",
+  "side_effects": "Dry mouth, headache, diarrhoea.",
+  "cautions": "Usually taken 30–60 minutes before breakfast or as directed. Long-term use should be reviewed by a doctor. Domperidone is used at the lowest dose for the shortest time; tell your doctor about heart problems."
+ },
+ {
+  "brand": "Pantocid",
+  "aliases": [
+   "Pantocid 40"
+  ],
+  "generic": "Pantoprazole 40 mg",
+  "form": "Tablet",
+  "class": "Proton pump inhibitor",
+  "uses": "Acidity, GERD, ulcers.",
+  "side_effects": "Headache, diarrhoea.",
+  "cautions": "Usually taken 30–60 minutes before breakfast or as directed. Long-term use should be reviewed by a doctor."
+ },
+ {
+  "brand": "Omez",
+  "aliases": [
+   "Omez 20"
+  ],
+  "generic": "Omeprazole 20 mg",
+  "form": "Capsule",
+  "class": "Proton pump inhibitor",
+  "uses": "Acidity, GERD, ulcers.",
+  "side_effects": "Headache, stomach upset.",
+  "cautions": "Usually taken 30–60 minutes before breakfast or as directed. Long-term use should be reviewed by a doctor."
+ },
+ {
+  "brand": "Razo-D",
+  "aliases": [
+   "Razo D",
+   "Razo 20"
+  ],
+  "generic": "Rabeprazole 20 mg + Domperidone 30 mg (SR)",
+  "form": "Capsule",
+  "class": "Acid reducer + anti-nausea",
+  "uses": "Acidity with nausea or bloating.",
+  "side_effects": "Headache, dry mouth.",
+  "cautions": "Usually taken 30–60 minutes before breakfast or as directed. Long-term use should be reviewed by a doctor."
+ },
+ {
+  "brand": "Famocid",
+  "aliases": [
+   "Famocid 40"
+  ],
+  "generic": "Famotidine (20/40 mg)",
+  "form": "Tablet",
+  "class": "H2 blocker (acid reducer)",
+  "uses": "Acidity, heartburn, ulcers.",
+  "side_effects": "Headache, dizziness, constipation.",
+  "cautions": "Take as directed, often before meals or at night."
+ },
+ {
+  "brand": "Digene",
+  "aliases": [
+   "Digene gel"
+  ],
+  "generic": "Antacid (magnesium/aluminium hydroxide with simethicone)",
+  "form": "Gel / chewable tablet",
+  "class": "Antacid",
+  "uses": "Quick relief of acidity, heartburn and gas.",
+  "side_effects": "Constipation or loose motions.",
+  "cautions": "Keep a 2-hour gap from other medicines (it can reduce their absorption). Not for long-term daily use without advice."
+ },
+ {
+  "brand": "Ondem 4",
+  "aliases": [
+   "Ondem",
+   "Emeset"
+  ],
+  "generic": "Ondansetron 4 mg",
+  "form": "Tablet",
+  "class": "Anti-emetic",
+  "uses": "Nausea and vomiting.",
+  "side_effects": "Headache, constipation.",
+  "cautions": "Tell the doctor about heart rhythm problems."
+ },
+ {
+  "brand": "Domstal",
+  "aliases": [],
+  "generic": "Domperidone 10 mg",
+  "form": "Tablet",
+  "class": "Anti-emetic / prokinetic",
+  "uses": "Nausea, vomiting and bloating.",
+  "side_effects": "Dry mouth, headache.",
+  "cautions": "Usually before food. Use the lowest dose for the shortest time; tell your doctor about heart problems."
+ },
+ {
+  "brand": "Electral",
+  "aliases": [
+   "ORS",
+   "Electral powder"
+  ],
+  "generic": "Oral rehydration salts (ORS)",
+  "form": "Powder",
+  "class": "Rehydration",
+  "uses": "Dehydration due to diarrhoea, vomiting or heat.",
+  "side_effects": "Usually none.",
+  "cautions": "Mix exactly as printed on the pack in clean drinking water; don't add sugar or salt. Seek care if there is blood in stools, no urine or drowsiness."
+ },
+ {
+  "brand": "Sporlac",
+  "aliases": [
+   "Sporlac DS",
+   "Bifilac"
+  ],
+  "generic": "Lactic acid bacillus (probiotic)",
+  "form": "Tablet",
+  "class": "Probiotic",
+  "uses": "Diarrhoea and to support gut health, often with antibiotics.",
+  "side_effects": "Usually none; mild gas.",
+  "cautions": "Keep a 2-hour gap from antibiotic doses if advised."
+ },
+ {
+  "brand": "Cremaffin",
+  "aliases": [
+   "Cremaffin Plus"
+  ],
+  "generic": "Liquid paraffin + Milk of magnesia",
+  "form": "Syrup",
+  "class": "Laxative",
+  "uses": "Constipation.",
+  "side_effects": "Loose stools, abdominal cramps.",
+  "cautions": "Usually taken at bedtime. Not for long-term use without advice."
+ },
+ {
+  "brand": "Duphalac",
+  "aliases": [],
+  "generic": "Lactulose",
+  "form": "Syrup",
+  "class": "Osmotic laxative",
+  "uses": "Constipation.",
+  "side_effects": "Gas, bloating, cramps.",
+  "cautions": "May take 1–2 days to work. Drink enough water."
+ },
+ {
+  "brand": "Augmentin 625 Duo",
+  "aliases": [
+   "Augmentin",
+   "Augmentin 625"
+  ],
+  "generic": "Amoxicillin 500 mg + Clavulanic acid 125 mg",
+  "form": "Tablet",
+  "class": "Antibiotic (penicillin)",
+  "uses": "Bacterial infections of throat, ear, sinus, chest, skin, urine and teeth.",
+  "side_effects": "Loose motions, nausea, rash.",
+  "cautions": "Complete the full course even if you feel better. Tell the doctor about any drug allergy. Stop and seek help if you get rash, swelling or breathing trouble. Do not take if allergic to penicillin. Usually taken with food."
+ },
+ {
+  "brand": "Clavam 625",
+  "aliases": [
+   "Clavam"
+  ],
+  "generic": "Amoxicillin 500 mg + Clavulanic acid 125 mg",
+  "form": "Tablet",
+  "class": "Antibiotic (penicillin)",
+  "uses": "Bacterial infections.",
+  "side_effects": "Loose motions, nausea.",
+  "cautions": "Complete the full course even if you feel better. Tell the doctor about any drug allergy. Stop and seek help if you get rash, swelling or breathing trouble. Do not take if allergic to penicillin."
+ },
+ {
+  "brand": "Mox 500",
+  "aliases": [
+   "Mox",
+   "Novamox 500"
+  ],
+  "generic": "Amoxicillin 500 mg",
+  "form": "Capsule",
+  "class": "Antibiotic (penicillin)",
+  "uses": "Bacterial infections.",
+  "side_effects": "Loose motions, nausea, rash.",
+  "cautions": "Complete the full course even if you feel better. Tell the doctor about any drug allergy. Stop and seek help if you get rash, swelling or breathing trouble. Do not take if allergic to penicillin."
+ },
+ {
+  "brand": "Azithral 500",
+  "aliases": [
+   "Azithral",
+   "Azee 500",
+   "Azee"
+  ],
+  "generic": "Azithromycin 500 mg",
+  "form": "Tablet",
+  "class": "Antibiotic (macrolide)",
+  "uses": "Bacterial infections of throat, chest, ear and skin; some other infections.",
+  "side_effects": "Loose motions, stomach pain, nausea.",
+  "cautions": "Complete the full course even if you feel better. Tell the doctor about any drug allergy. Stop and seek help if you get rash, swelling or breathing trouble. Often a short course (e.g. 3–5 days) — take exactly as written."
+ },
+ {
+  "brand": "Taxim-O 200",
+  "aliases": [
+   "Taxim O",
+   "Taxim-O",
+   "Zifi 200"
+  ],
+  "generic": "Cefixime 200 mg",
+  "form": "Tablet",
+  "class": "Antibiotic (cephalosporin)",
+  "uses": "Urinary, chest, throat infections and typhoid.",
+  "side_effects": "Loose motions, stomach pain.",
+  "cautions": "Complete the full course even if you feel better. Tell the doctor about any drug allergy. Stop and seek help if you get rash, swelling or breathing trouble."
+ },
+ {
+  "brand": "Cifran 500",
+  "aliases": [
+   "Ciplox 500",
+   "Cifran"
+  ],
+  "generic": "Ciprofloxacin 500 mg",
+  "form": "Tablet",
+  "class": "Antibiotic (fluoroquinolone)",
+  "uses": "Urinary, gut and some other bacterial infections.",
+  "side_effects": "Nausea, loose motions, dizziness.",
+  "cautions": "Complete the full course even if you feel better. Tell the doctor about any drug allergy. Stop and seek help if you get rash, swelling or breathing trouble. Keep a gap from antacids, iron, calcium and milk. Stop and tell the doctor if you get tendon pain."
+ },
+ {
+  "brand": "Oflox 200",
+  "aliases": [
+   "Oflox"
+  ],
+  "generic": "Ofloxacin 200 mg",
+  "form": "Tablet",
+  "class": "Antibiotic (fluoroquinolone)",
+  "uses": "Urinary, gut and respiratory infections.",
+  "side_effects": "Nausea, dizziness.",
+  "cautions": "Complete the full course even if you feel better. Tell the doctor about any drug allergy. Stop and seek help if you get rash, swelling or breathing trouble. Keep a gap from antacids, iron and calcium."
+ },
+ {
+  "brand": "O2",
+  "aliases": [
+   "O2 tablet",
+   "O 2"
+  ],
+  "generic": "Ofloxacin 200 mg + Ornidazole 500 mg",
+  "form": "Tablet",
+  "class": "Antibiotic + antiprotozoal",
+  "uses": "Diarrhoea / dysentery caused by bacteria or amoeba.",
+  "side_effects": "Nausea, metallic taste, dizziness.",
+  "cautions": "Complete the full course even if you feel better. Tell the doctor about any drug allergy. Stop and seek help if you get rash, swelling or breathing trouble. Avoid alcohol during the course and for at least 2–3 days after (can cause severe vomiting and flushing)."
+ },
+ {
+  "brand": "Norflox-TZ",
+  "aliases": [
+   "Norflox TZ",
+   "Norflox"
+  ],
+  "generic": "Norfloxacin 400 mg + Tinidazole 600 mg",
+  "form": "Tablet",
+  "class": "Antibiotic + antiprotozoal",
+  "uses": "Diarrhoea and dysentery.",
+  "side_effects": "Nausea, metallic taste.",
+  "cautions": "Complete the full course even if you feel better. Tell the doctor about any drug allergy. Stop and seek help if you get rash, swelling or breathing trouble. Avoid alcohol during the course and for at least 2–3 days after (can cause severe vomiting and flushing)."
+ },
+ {
+  "brand": "Metrogyl 400",
+  "aliases": [
+   "Metrogyl",
+   "Flagyl 400",
+   "Flagyl"
+  ],
+  "generic": "Metronidazole 400 mg",
+  "form": "Tablet",
+  "class": "Antibiotic / antiprotozoal",
+  "uses": "Amoebic dysentery, some gut, dental and gynaecological infections.",
+  "side_effects": "Metallic taste, nausea.",
+  "cautions": "Complete the full course even if you feel better. Tell the doctor about any drug allergy. Stop and seek help if you get rash, swelling or breathing trouble. Avoid alcohol during the course and for at least 2–3 days after (can cause severe vomiting and flushing)."
+ },
+ {
+  "brand": "Doxy-1 L-DR Forte",
+  "aliases": [
+   "Doxy 1",
+   "Doxy-1"
+  ],
+  "generic": "Doxycycline 100 mg + Lactic acid bacillus",
+  "form": "Capsule",
+  "class": "Antibiotic (tetracycline)",
+  "uses": "Various bacterial infections, including chest, skin and some fevers.",
+  "side_effects": "Nausea, sun sensitivity.",
+  "cautions": "Complete the full course even if you feel better. Tell the doctor about any drug allergy. Stop and seek help if you get rash, swelling or breathing trouble. Take with plenty of water, stay upright for 30 minutes; avoid in pregnancy and young children unless advised."
+ },
+ {
+  "brand": "Allegra 120",
+  "aliases": [
+   "Allegra",
+   "Allegra 180"
+  ],
+  "generic": "Fexofenadine (120 mg / 180 mg)",
+  "form": "Tablet",
+  "class": "Antihistamine (non-drowsy)",
+  "uses": "Allergic cold, sneezing, itching, hives.",
+  "side_effects": "Headache; drowsiness is uncommon.",
+  "cautions": "Avoid taking with fruit juices close to the dose."
+ },
+ {
+  "brand": "Cetzine",
+  "aliases": [
+   "Cetzine 10",
+   "Okacet"
+  ],
+  "generic": "Cetirizine 10 mg",
+  "form": "Tablet",
+  "class": "Antihistamine",
+  "uses": "Allergy, sneezing, runny nose, itching.",
+  "side_effects": "Drowsiness, dry mouth.",
+  "cautions": "May cause sleepiness — avoid driving if drowsy; avoid alcohol."
+ },
+ {
+  "brand": "Levocet",
+  "aliases": [
+   "Levocet 5",
+   "Xyzal"
+  ],
+  "generic": "Levocetirizine 5 mg",
+  "form": "Tablet",
+  "class": "Antihistamine",
+  "uses": "Allergy, sneezing, itching, hives.",
+  "side_effects": "Drowsiness, dry mouth.",
+  "cautions": "Often taken at night. Avoid alcohol."
+ },
+ {
+  "brand": "Montair-LC",
+  "aliases": [
+   "Montair LC",
+   "Montek LC",
+   "Montair"
+  ],
+  "generic": "Montelukast 10 mg + Levocetirizine 5 mg",
+  "form": "Tablet",
+  "class": "Leukotriene blocker + antihistamine",
+  "uses": "Allergic rhinitis, allergic cough and sneezing.",
+  "side_effects": "Drowsiness, headache, dry mouth.",
+  "cautions": "Usually taken at night. Tell the doctor about any mood or sleep changes."
+ },
+ {
+  "brand": "Avil 25",
+  "aliases": [
+   "Avil"
+  ],
+  "generic": "Pheniramine maleate 25 mg",
+  "form": "Tablet",
+  "class": "Antihistamine",
+  "uses": "Allergic reactions, itching, hives.",
+  "side_effects": "Drowsiness, dry mouth.",
+  "cautions": "Causes sleepiness — avoid driving and alcohol."
+ },
+ {
+  "brand": "Sinarest",
+  "aliases": [],
+  "generic": "Paracetamol + Phenylephrine + Chlorpheniramine (some variants add caffeine)",
+  "form": "Tablet",
+  "class": "Cold & flu combination",
+  "uses": "Common cold: blocked nose, sneezing, fever, body ache.",
+  "side_effects": "Drowsiness, dry mouth.",
+  "cautions": "Do not take more than the maximum daily amount on the label. Avoid alcohol. Do not take together with other medicines that also contain paracetamol (many cold and pain combinations do). Use with care in high blood pressure."
+ },
+ {
+  "brand": "Ascoril LS",
+  "aliases": [
+   "Ascoril",
+   "Ascoril LS syrup"
+  ],
+  "generic": "Ambroxol + Levosalbutamol + Guaifenesin",
+  "form": "Syrup",
+  "class": "Cough syrup (mucolytic + bronchodilator)",
+  "uses": "Cough with phlegm/mucus.",
+  "side_effects": "Tremor, fast heartbeat, nausea.",
+  "cautions": "Measure the dose with the cup provided."
+ },
+ {
+  "brand": "Mucinac 600",
+  "aliases": [
+   "Mucinac"
+  ],
+  "generic": "Acetylcysteine 600 mg",
+  "form": "Effervescent tablet",
+  "class": "Mucolytic",
+  "uses": "Thick mucus in chest conditions.",
+  "side_effects": "Nausea, stomach upset.",
+  "cautions": "Dissolve/take as directed with water."
+ },
+ {
+  "brand": "Asthalin Inhaler",
+  "aliases": [
+   "Asthalin",
+   "Salbutamol inhaler"
+  ],
+  "generic": "Salbutamol 100 mcg/puff",
+  "form": "Inhaler",
+  "class": "Bronchodilator (reliever)",
+  "uses": "Quick relief of wheezing and breathlessness in asthma/COPD.",
+  "side_effects": "Tremor, fast heartbeat, headache.",
+  "cautions": "Seek urgent care if you need it much more often than usual or it stops helping."
+ },
+ {
+  "brand": "Budecort Inhaler",
+  "aliases": [
+   "Budecort"
+  ],
+  "generic": "Budesonide",
+  "form": "Inhaler / respules",
+  "class": "Inhaled steroid (preventer)",
+  "uses": "Prevents asthma attacks when used regularly.",
+  "side_effects": "Hoarse voice, mouth thrush.",
+  "cautions": "Rinse your mouth after use. Not for immediate relief."
+ },
+ {
+  "brand": "Deriphyllin",
+  "aliases": [
+   "Deriphyllin Retard"
+  ],
+  "generic": "Etofylline + Theophylline",
+  "form": "Tablet",
+  "class": "Bronchodilator",
+  "uses": "Asthma and COPD.",
+  "side_effects": "Nausea, palpitations, sleeplessness.",
+  "cautions": "Avoid excess tea/coffee. Tell the doctor about other medicines (many interact)."
+ },
+ {
+  "brand": "Otrivin",
+  "aliases": [
+   "Otrivin nasal"
+  ],
+  "generic": "Xylometazoline nasal drops/spray",
+  "form": "Nasal spray / drops",
+  "class": "Nasal decongestant",
+  "uses": "Blocked nose.",
+  "side_effects": "Nasal stinging.",
+  "cautions": "Do not use for more than 5–7 days in a row (rebound blockage)."
+ },
+ {
+  "brand": "Wysolone",
+  "aliases": [
+   "Wysolone 10",
+   "Wysolone 20",
+   "Omnacortil"
+  ],
+  "generic": "Prednisolone (5/10/20 mg)",
+  "form": "Tablet",
+  "class": "Corticosteroid",
+  "uses": "Severe allergy, asthma flare, inflammation, many other conditions.",
+  "side_effects": "Increased appetite, acidity, high sugar, sleep problems.",
+  "cautions": "Usually after food, in the morning. Do not stop suddenly after a long course — follow the taper on the slip."
+ },
+ {
+  "brand": "Glycomet 500",
+  "aliases": [
+   "Glycomet",
+   "Glycomet SR"
+  ],
+  "generic": "Metformin 500 mg",
+  "form": "Tablet",
+  "class": "Anti-diabetic (biguanide)",
+  "uses": "Type 2 diabetes.",
+  "side_effects": "Stomach upset, loose motions, metallic taste.",
+  "cautions": "Take with or after food. Tell the doctor before scans with contrast dye or surgery."
+ },
+ {
+  "brand": "Glycomet-GP 1",
+  "aliases": [
+   "Glycomet GP",
+   "Glycomet-GP 2"
+  ],
+  "generic": "Glimepiride 1 mg + Metformin 500 mg",
+  "form": "Tablet",
+  "class": "Anti-diabetic combination",
+  "uses": "Type 2 diabetes.",
+  "side_effects": "Low blood sugar, stomach upset.",
+  "cautions": "Take with breakfast; don't skip meals. Know the signs of low sugar (sweating, shaking) — eat sugar and inform the doctor."
+ },
+ {
+  "brand": "Amaryl",
+  "aliases": [
+   "Amaryl 1",
+   "Amaryl 2"
+  ],
+  "generic": "Glimepiride (1/2 mg)",
+  "form": "Tablet",
+  "class": "Anti-diabetic (sulfonylurea)",
+  "uses": "Type 2 diabetes.",
+  "side_effects": "Low blood sugar.",
+  "cautions": "Take with breakfast; don't skip meals."
+ },
+ {
+  "brand": "Janumet",
+  "aliases": [
+   "Janumet 50/500"
+  ],
+  "generic": "Sitagliptin + Metformin",
+  "form": "Tablet",
+  "class": "Anti-diabetic combination",
+  "uses": "Type 2 diabetes.",
+  "side_effects": "Stomach upset, headache.",
+  "cautions": "Take with meals."
+ },
+ {
+  "brand": "Telma 40",
+  "aliases": [
+   "Telma",
+   "Telma 20",
+   "Telma 80"
+  ],
+  "generic": "Telmisartan 40 mg",
+  "form": "Tablet",
+  "class": "Blood pressure (ARB)",
+  "uses": "High blood pressure.",
+  "side_effects": "Dizziness, tiredness.",
+  "cautions": "Take at the same time daily; don't stop on your own. Not for use in pregnancy."
+ },
+ {
+  "brand": "Telma-H",
+  "aliases": [
+   "Telma H"
+  ],
+  "generic": "Telmisartan 40 mg + Hydrochlorothiazide 12.5 mg",
+  "form": "Tablet",
+  "class": "Blood pressure combination",
+  "uses": "High blood pressure.",
+  "side_effects": "Dizziness, frequent urination.",
+  "cautions": "Usually in the morning. Not for use in pregnancy."
+ },
+ {
+  "brand": "Amlong 5",
+  "aliases": [
+   "Amlong",
+   "Amlodac 5",
+   "Amlokind 5"
+  ],
+  "generic": "Amlodipine 5 mg",
+  "form": "Tablet",
+  "class": "Blood pressure (calcium channel blocker)",
+  "uses": "High blood pressure, angina.",
+  "side_effects": "Ankle swelling, headache, flushing.",
+  "cautions": "Take at the same time daily; don't stop on your own."
+ },
+ {
+  "brand": "Losar 50",
+  "aliases": [
+   "Losar",
+   "Losacar 50"
+  ],
+  "generic": "Losartan 50 mg",
+  "form": "Tablet",
+  "class": "Blood pressure (ARB)",
+  "uses": "High blood pressure; kidney protection in diabetes.",
+  "side_effects": "Dizziness.",
+  "cautions": "Not for use in pregnancy."
+ },
+ {
+  "brand": "Ecosprin 75",
+  "aliases": [
+   "Ecosprin",
+   "Ecosprin 150"
+  ],
+  "generic": "Aspirin 75 mg",
+  "form": "Tablet",
+  "class": "Antiplatelet (blood thinner)",
+  "uses": "Preventing heart attack and stroke in people at risk.",
+  "side_effects": "Acidity, easy bruising.",
+  "cautions": "Take after food. Tell any dentist/surgeon you take it. Seek care for black stools or vomiting blood."
+ },
+ {
+  "brand": "Clopilet 75",
+  "aliases": [
+   "Clopilet",
+   "Plavix"
+  ],
+  "generic": "Clopidogrel 75 mg",
+  "form": "Tablet",
+  "class": "Antiplatelet (blood thinner)",
+  "uses": "After heart attack/stent, stroke prevention.",
+  "side_effects": "Bleeding, bruising.",
+  "cautions": "Never stop without your cardiologist's advice."
+ },
+ {
+  "brand": "Atorva 10",
+  "aliases": [
+   "Atorva",
+   "Atorva 20",
+   "Atorvas",
+   "Lipitor"
+  ],
+  "generic": "Atorvastatin (10/20/40 mg)",
+  "form": "Tablet",
+  "class": "Cholesterol-lowering (statin)",
+  "uses": "High cholesterol; heart and stroke prevention.",
+  "side_effects": "Muscle aches, stomach upset.",
+  "cautions": "Tell the doctor about unexplained muscle pain or weakness."
+ },
+ {
+  "brand": "Rosuvas 10",
+  "aliases": [
+   "Rosuvas",
+   "Rozavel 10"
+  ],
+  "generic": "Rosuvastatin (5/10/20 mg)",
+  "form": "Tablet",
+  "class": "Cholesterol-lowering (statin)",
+  "uses": "High cholesterol; heart and stroke prevention.",
+  "side_effects": "Muscle aches, headache.",
+  "cautions": "Tell the doctor about unexplained muscle pain."
+ },
+ {
+  "brand": "Thyronorm",
+  "aliases": [
+   "Thyronorm 25",
+   "Thyronorm 50",
+   "Eltroxin",
+   "Thyrox"
+  ],
+  "generic": "Levothyroxine (12.5–150 mcg)",
+  "form": "Tablet",
+  "class": "Thyroid hormone",
+  "uses": "Hypothyroidism (underactive thyroid).",
+  "side_effects": "Palpitations or weight loss if the dose is too high.",
+  "cautions": "Take on an empty stomach in the morning, 30–60 minutes before breakfast; keep a 4-hour gap from calcium, iron and antacids."
+ },
+ {
+  "brand": "Shelcal 500",
+  "aliases": [
+   "Shelcal",
+   "Shelcal HD"
+  ],
+  "generic": "Calcium carbonate + Vitamin D3",
+  "form": "Tablet",
+  "class": "Calcium supplement",
+  "uses": "Calcium/vitamin D deficiency, bone health, pregnancy.",
+  "side_effects": "Constipation, gas.",
+  "cautions": "Keep a gap of a few hours from thyroid medicine and iron tablets."
+ },
+ {
+  "brand": "Uprise-D3 60K",
+  "aliases": [
+   "Uprise D3",
+   "D-Rise 60K",
+   "Calcirol"
+  ],
+  "generic": "Cholecalciferol (Vitamin D3) 60,000 IU",
+  "form": "Capsule / sachet",
+  "class": "Vitamin D supplement",
+  "uses": "Vitamin D deficiency.",
+  "side_effects": "Rare at prescribed doses.",
+  "cautions": "This is a high-strength dose usually taken once a WEEK or as written — never daily unless the slip clearly says so."
+ },
+ {
+  "brand": "Becosules",
+  "aliases": [
+   "Becosules Z"
+  ],
+  "generic": "Vitamin B-complex with Vitamin C",
+  "form": "Capsule",
+  "class": "Multivitamin",
+  "uses": "Vitamin B deficiency, mouth ulcers, general weakness.",
+  "side_effects": "Bright yellow urine (harmless).",
+  "cautions": "Usually after food."
+ },
+ {
+  "brand": "Neurobion Forte",
+  "aliases": [],
+  "generic": "Vitamin B1 + B6 + B12",
+  "form": "Tablet",
+  "class": "Vitamin B supplement",
+  "uses": "Vitamin B deficiency, nerve health.",
+  "side_effects": "Usually none.",
+  "cautions": "Usually after food."
+ },
+ {
+  "brand": "Zincovit",
+  "aliases": [
+   "Zincovit syrup"
+  ],
+  "generic": "Multivitamin + multimineral with zinc",
+  "form": "Tablet",
+  "class": "Multivitamin",
+  "uses": "General nutritional supplement.",
+  "side_effects": "Mild stomach upset.",
+  "cautions": "Usually after food."
+ },
+ {
+  "brand": "Limcee",
+  "aliases": [],
+  "generic": "Vitamin C 500 mg",
+  "form": "Chewable tablet",
+  "class": "Vitamin C supplement",
+  "uses": "Vitamin C deficiency, immunity support.",
+  "side_effects": "Acidity in some people.",
+  "cautions": "Chewable — chew before swallowing."
+ },
+ {
+  "brand": "Orofer XT",
+  "aliases": [
+   "Orofer"
+  ],
+  "generic": "Ferrous ascorbate + Folic acid",
+  "form": "Tablet",
+  "class": "Iron supplement",
+  "uses": "Iron-deficiency anaemia, pregnancy.",
+  "side_effects": "Black stools (harmless), constipation, nausea.",
+  "cautions": "Keep a gap from calcium, tea/coffee and antacids."
+ },
+ {
+  "brand": "Folvite 5",
+  "aliases": [
+   "Folvite"
+  ],
+  "generic": "Folic acid 5 mg",
+  "form": "Tablet",
+  "class": "Vitamin B9",
+  "uses": "Folate deficiency, pregnancy planning, anaemia.",
+  "side_effects": "Usually none.",
+  "cautions": "Take as written."
+ },
+ {
+  "brand": "Vertin 16",
+  "aliases": [
+   "Vertin",
+   "Vertin 8"
+  ],
+  "generic": "Betahistine 16 mg",
+  "form": "Tablet",
+  "class": "Anti-vertigo",
+  "uses": "Vertigo, dizziness from inner-ear problems.",
+  "side_effects": "Mild stomach upset, headache.",
+  "cautions": "Usually after food."
+ },
+ {
+  "brand": "Stemetil",
+  "aliases": [
+   "Stemetil MD"
+  ],
+  "generic": "Prochlorperazine 5 mg",
+  "form": "Tablet",
+  "class": "Anti-emetic / anti-vertigo",
+  "uses": "Vertigo, nausea, vomiting.",
+  "side_effects": "Drowsiness, restlessness.",
+  "cautions": "Avoid driving and alcohol."
+ },
+ {
+  "brand": "Nexito 10",
+  "aliases": [
+   "Nexito",
+   "Nexito 5"
+  ],
+  "generic": "Escitalopram 10 mg",
+  "form": "Tablet",
+  "class": "Antidepressant (SSRI)",
+  "uses": "Depression and anxiety.",
+  "side_effects": "Nausea, sleep changes, headache in the first weeks.",
+  "cautions": "Takes 2–4 weeks to work. Do not stop suddenly — the doctor will taper."
+ },
+ {
+  "brand": "Alprax 0.25",
+  "aliases": [
+   "Alprax",
+   "Alprax 0.5"
+  ],
+  "generic": "Alprazolam 0.25 mg",
+  "form": "Tablet",
+  "class": "Anti-anxiety (benzodiazepine)",
+  "uses": "Anxiety, panic (short-term).",
+  "side_effects": "Drowsiness, dizziness.",
+  "cautions": "Habit-forming — use only as prescribed. No alcohol or driving. Do not stop suddenly after regular use."
+ },
+ {
+  "brand": "T-Bact",
+  "aliases": [
+   "T Bact",
+   "TBact"
+  ],
+  "generic": "Mupirocin 2% ointment",
+  "form": "Ointment",
+  "class": "Antibiotic ointment",
+  "uses": "Skin infections, infected cuts and boils.",
+  "side_effects": "Local burning or itching.",
+  "cautions": "Apply a thin layer as directed, usually for up to 10 days."
+ },
+ {
+  "brand": "Candid Cream",
+  "aliases": [
+   "Candid",
+   "Candid B"
+  ],
+  "generic": "Clotrimazole 1%",
+  "form": "Cream",
+  "class": "Antifungal",
+  "uses": "Fungal skin infections (ringworm, jock itch).",
+  "side_effects": "Local irritation.",
+  "cautions": "Continue for 1–2 weeks after the rash clears, as advised."
+ },
+ {
+  "brand": "Betnovate",
+  "aliases": [
+   "Betnovate N",
+   "Betnovate C"
+  ],
+  "generic": "Betamethasone (steroid cream)",
+  "form": "Cream",
+  "class": "Topical steroid",
+  "uses": "Eczema, dermatitis, itchy inflamed skin.",
+  "side_effects": "Skin thinning with long use.",
+  "cautions": "Use only as long as advised; avoid on the face unless told; not for fungal infections alone."
+ },
+ {
+  "brand": "Soframycin",
+  "aliases": [],
+  "generic": "Framycetin",
+  "form": "Cream",
+  "class": "Antibiotic cream",
+  "uses": "Minor cuts, burns and skin infections.",
+  "side_effects": "Local irritation.",
+  "cautions": "Apply on clean skin as directed."
+ },
+ {
+  "brand": "Ciplox Eye/Ear Drops",
+  "aliases": [
+   "Ciplox D",
+   "Ciplox drops"
+  ],
+  "generic": "Ciprofloxacin 0.3% drops",
+  "form": "Drops",
+  "class": "Antibiotic drops",
+  "uses": "Bacterial eye or ear infections.",
+  "side_effects": "Brief stinging.",
+  "cautions": "Don't touch the dropper to the eye/ear. Complete the course."
+ }
+]
